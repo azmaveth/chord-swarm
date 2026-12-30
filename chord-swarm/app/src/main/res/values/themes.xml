@@ -1,0 +1,8 @@
+<resources>
+    <color name="night">#0F1720</color>
+    <style name="Theme.ChordSwarm" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+        <item name="android:colorBackground">@color/night</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
