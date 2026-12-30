@@ -20,7 +20,14 @@ Moths named after software bugs fly at your lamp. You catch each one by typing i
 - No account, no ads, no network permission. Progress stays on the phone.
 
 It needs Android 10 or later. Without a Twiddler you can press chords on the screen with several fingers.
-To build and install it, see [chord-swarm/README.md](chord-swarm/README.md).
+
+### Install it
+
+Download `chord-swarm-<version>.apk` from the [latest release](https://github.com/azmaveth/chord-swarm/releases/latest) on your
+phone and open it. Android asks you to allow installs from your browser the first time. The game has no network access, so it
+cannot update itself: install a newer release over the old one and your progress stays.
+
+To build it yourself, see [chord-swarm/README.md](chord-swarm/README.md).
 
 The diagram and the instructions assume the left hand. The game only teaches the layout below, so load that first.
 

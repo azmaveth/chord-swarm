@@ -12,7 +12,11 @@ Install it on your phone with:
     adb -s <phone serial> install -r app/build/outputs/apk/release/app-release.apk
 
 With several devices connected, avoid Gradle's `installDebug`: it installs on all of them. The release build is signed with
-your own debug key, so a build from another machine will not install over it.
+your own debug key, so it will not install over the published app or over a build from another machine. Uninstall that one
+first, which also deletes its progress.
+
+Published builds are signed by passing `-Psigning=/path/to/signing.properties`, a file with `storeFile`, `storePassword`,
+`keyAlias` and `keyPassword`. Keep that file and the key out of the repository.
 
 ## Layout
 

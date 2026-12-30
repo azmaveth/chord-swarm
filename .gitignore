@@ -3,3 +3,8 @@ __pycache__/
 *.apk
 # Copies of what was on a Twiddler before loading a new config
 twiddler*/device-backup-*/
+# Signing keys
+*.p12
+*.jks
+*.keystore
+signing.properties
